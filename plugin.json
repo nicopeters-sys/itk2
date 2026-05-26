@@ -1,0 +1,6 @@
+{
+  "namespace": "AsusOrder",
+  "serviceProvider": "AsusOrder\\\\Providers\\\\AsusOrderServiceProvider",
+  "version": "1.0.0",
+  "license": "MIT"
+}
